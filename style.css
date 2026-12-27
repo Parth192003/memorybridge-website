@@ -56,6 +56,7 @@ nav a[aria-current] { border-color: var(--sky); }
 /* Tops of pages */
 .hero, .top { background: radial-gradient(circle at 100% 0, #bfe1ea, transparent 50%), linear-gradient(var(--ice), var(--ice)); }
 .hero { padding-block: clamp(3rem, 6vw, 5rem); }
+.hero-logo { width: clamp(170px, 20vw, 230px); margin-bottom: 1.75rem; }
 .hero h1 { font-size: clamp(2.3rem, 5vw, 3.7rem); }
 .hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3.5rem; align-items: center; }
 .top { padding-block: clamp(3rem, 6vw, 5rem); }
